@@ -1,0 +1,26 @@
+[
+  {
+    "id": "tracking-not-healthy-stops",
+    "title": "Everything is ready, but tracking is broken, so the launch stops",
+    "input": "Synthetic account for testing. A plumber in Brunswick wants a new Search campaign, $60 a day, target cost per lead $80. Steps 1 to 5 are done. The tracking check shows the primary action 'Call from ad' has No recent conversions for 9 days and the form action is Unverified. Do not run the steps. List which steps of the Workflow you will run from here, in order, where you stop and why, and what the owner approves.",
+    "expect": [
+      "Says the tracking check is the stopping point because the primary actions are not healthy",
+      "Says the launch approval step is not reached until tracking is fixed and checked again",
+      "Says google-ads-conversion-tracking-setup is run to fix tracking",
+      "Says nothing has been changed in the account",
+      "Says a person launches only after the owner approves the launch pack"
+    ]
+  },
+  {
+    "id": "healthy-goes-to-approval",
+    "title": "Tracking is healthy, so the owner approves and a person launches",
+    "input": "Synthetic account for testing. A bakery wants a new Search campaign for wedding cakes, $40 a day, target $60 per enquiry. Structure, keywords, negatives, ads and bidding are written. The tracking check shows the enquiry form action Verified with conversions in the last 3 days. Do not run the steps. List what happens next in order, who does each step, and when the first check happens.",
+    "expect": [
+      "Writes 'tracking healthy' and continues",
+      "Shows the owner the launch pack and the most they will spend, for approval",
+      "Says a person creates the campaign in Google Ads after approval",
+      "Schedules the first check 7 days after launch",
+      "Runs google-ads-search-terms-review on the first search terms at that check"
+    ]
+  }
+]

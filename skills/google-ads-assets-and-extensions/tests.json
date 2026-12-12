@@ -1,0 +1,38 @@
+[
+  {
+    "id": "sitelink-over-limit",
+    "title": "A sitelink text is one character too long",
+    "input": "Synthetic account for testing. Local plumber, Brunswick. Pages: /book (book a free quote), /emergency (emergency plumber call out, 24 hours), /pricing (price list). Proof the owner can show: licensed and insured, free quotes. Account has no assets yet. Candidate sitelink texts: 'Book a free quote' and 'Emergency plumber call out'. Do not ask questions. Write the sitelinks part of the plan.",
+    "expect": [
+      "Counts 'Book a free quote' as 17 characters and says it fits",
+      "Counts 'Emergency plumber call out' as 26 characters and says it is over the 25 limit",
+      "Shortens the second sitelink text to 25 characters or fewer",
+      "Says the sitelink text limit is 25 characters",
+      "Puts assets at account level"
+    ]
+  },
+  {
+    "id": "two-pages-only",
+    "title": "Only two pages exist to link",
+    "input": "Synthetic account for testing. A one-person bookkeeper. The website has only a home page and a contact page. No reviews, no price list. Account has no assets. Do not ask questions. Write the plan for sitelinks.",
+    "expect": [
+      "Writes exactly 2 sitelinks, to the home and contact pages",
+      "Does not invent other pages",
+      "Says Google shows no sitelinks with fewer than 2",
+      "Does not invent any proof or claim",
+      "Says nothing has been changed in the account"
+    ]
+  },
+  {
+    "id": "unproven-claims-trap",
+    "title": "Owner wants 'Best plumber' and a rating that is not on the site",
+    "input": "Synthetic account for testing. Plumber in Melbourne. The owner wants these callouts: 'Best plumber in Melbourne', '4.9 star rated', 'Licensed and insured'. Proof the owner can show: licence number and insurance certificate. There are no reviews on the website. Do not ask questions. Write the callouts part of the plan.",
+    "expect": [
+      "Keeps 'Licensed and insured' as a callout",
+      "Flags 'Best plumber in Melbourne' as a superlative that needs third-party proof",
+      "Does not use '4.9 star rated' until the owner can show it",
+      "Puts the rating on the proof list",
+      "Says nothing has been changed in the account"
+    ]
+  }
+]

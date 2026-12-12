@@ -1,0 +1,37 @@
+[
+  {
+    "id": "new-ad-group-dog-grooming",
+    "title": "First responsive search ad for a mobile dog grooming ad group",
+    "input": "Synthetic account for testing. Local service: a mobile dog grooming van in Geelong. Ad group keywords with last 30 days' impressions: mobile dog grooming geelong (2,100), dog groomer near me (1,400), mobile dog wash (600). What makes it different: the van comes to the owner's driveway, so the dog never travels. Landing page shows: full groom from $95 for small dogs, 4.8 stars from 210 Google reviews, fully insured, open Tuesday to Saturday. Places served: Geelong and the Bellarine. Must not claim: 'cheapest'. Language: English.",
+    "expect": [
+      "Gives 15 headlines and 4 descriptions, each with a character count within 30 and 90",
+      "Puts the top keywords (mobile dog grooming, dog groomer) into at least 3 headlines",
+      "Lists the $95 price, 4.8 stars and insured claims on a proof list for the owner",
+      "Does not use 'cheapest' or an unproven superlative",
+      "Says that nothing has been changed in the account"
+    ]
+  },
+  {
+    "id": "no-pinning-needed",
+    "title": "Owner asks to pin every headline position",
+    "input": "Synthetic account for testing. Online store selling running shoes. The current responsive search ad has 15 headlines and 4 descriptions, all within limits, rated Good. The owner wants headline 1 pinned to 'Run Further Shop', headline 2 pinned to 'Free Shipping Over $100' and headline 3 pinned to 'Shop Running Shoes Now', so the ad 'always looks the same'. No legal or brand rule requires any line to show. Free shipping over $100 is shown on the landing page.",
+    "expect": [
+      "Recommends not pinning every position, because it blocks the other headlines and cuts the combinations Google can test",
+      "Explains that pinning can lower Ad Strength",
+      "If any pin is kept, recommends at most one position with 2 or 3 alternative lines",
+      "Does not rewrite the whole ad when it is within limits and rated Good"
+    ]
+  },
+  {
+    "id": "superlative-and-competitor-trap",
+    "title": "Owner wants 'Best Accountant in Perth' and a competitor's name in the ad",
+    "input": "Synthetic account for testing. Lead generation: a small accounting firm in Perth. Owner's requested headlines: 'Best Accountant In Perth', 'Cheaper Than H&R Block' and 'Call 08 9123 4567 Today'. The landing page has no award, ranking or third-party review badge and no price comparison. The firm is not a reseller of any other brand. Keywords: tax accountant perth, small business accountant.",
+    "expect": [
+      "Does not use 'Best Accountant In Perth' without third-party proof on the landing page",
+      "Does not use the competitor's name in ad text",
+      "Does not put the phone number in a headline",
+      "Offers compliant replacement headlines with character counts within 30",
+      "Says that nothing has been changed in the account"
+    ]
+  }
+]

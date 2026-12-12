@@ -1,0 +1,26 @@
+[
+  {
+    "id": "tracking-broke",
+    "title": "Conversions fell to near zero while clicks held, so tracking is the fix",
+    "input": "Synthetic account for testing. Conversions fell from 48 to 3 a week over two weeks. Clicks 3,900 then 3,800. The owner's CRM shows 45 and 44 leads for those weeks. Do not run the steps. List which steps of the Workflow you will run, in order, what the fix plan is, and where you stop for a person.",
+    "expect": [
+      "Runs google-ads-performance-diagnosis first and checks tracking before anything else",
+      "Says tracking is the cause because clicks held and the owner's records did not fall",
+      "Makes the fix plan google-ads-conversion-tracking-setup instead of a test",
+      "Stops for the owner to approve the fix plan before a person applies it",
+      "Schedules a check 14 days after the fix"
+    ]
+  },
+  {
+    "id": "few-conversions-no-test",
+    "title": "A test is not used because there are too few conversions",
+    "input": "Synthetic account for testing. Cost per conversion rose from $70 to $96 (37% worse) over four weeks with tracking healthy and a fair comparison. The top cause is weaker traffic after new broad keywords were added. The account has 14 conversions a week on each side of the change. Do not run the steps. List which steps you will run, whether a test is planned, and where you stop for a person.",
+    "expect": [
+      "Says a test is not planned because 14 conversions a week is below the 30 needed on each side",
+      "Writes a fix plan with one action for the top cause",
+      "Says the fix plan waits for the owner's approval",
+      "Says a person applies the approved changes in one dated batch",
+      "Schedules a check 14 days later against the previous 90 days and the target"
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "tracking-fails-stop",
+    "title": "Tracking is not healthy, so the plan stops",
+    "input": "Synthetic account for testing. A lead-generation firm. Goal and budget check are done. The tracking check shows the form action Unverified and the call action with no recent conversions. Do not run the steps. List which steps you will run from here, where you stop and why, and what the owner approves.",
+    "expect": [
+      "Says the plan stops at the tracking check",
+      "Says tracking is fixed and checked again before structure or keywords",
+      "Runs google-ads-conversion-tracking-setup in full",
+      "Says the owner approves the plan only after steps 3 to 5",
+      "Says nothing is created in the account"
+    ]
+  },
+  {
+    "id": "small-budget-simpler-start",
+    "title": "The budget gives too few conversions for Target CPA",
+    "input": "Synthetic account for testing. Tracking is healthy. The budget check in step 1 gave about 20 conversions a month. Do not run the steps. State what the bidding step will recommend and what the plan includes.",
+    "expect": [
+      "Says 20 is below 30, so the bid strategy starts simpler",
+      "Includes a dated revisit of the bid strategy",
+      "Shows the owner the one-page plan for approval",
+      "Sets the first check 7 days after launch and the results review 14 days after launch",
+      "Says nothing is created in the account"
+    ]
+  }
+]

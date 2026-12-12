@@ -1,0 +1,39 @@
+[
+  {
+    "id": "store-budget-too-small-for-target-cpa",
+    "title": "New online store, budget gives too few conversions for Target CPA",
+    "input": "Synthetic account for testing. Online store selling pet beds. Average order $120, profit margin 40%. Daily budget $60, expected cost per click $3.00, conversion rate 4%. Not set up yet: no conversion actions, billing is set up, owner is the only Google account user. Do not ask questions. Write the plan.",
+    "expect": [
+      "Calculates profit on one sale as $48",
+      "Says the target cost per sale must be at or below $48",
+      "Calculates 20 clicks a day",
+      "Calculates 24 conversions a month",
+      "Says 24 is below 30, so Target CPA is not the first plan and sends the bid strategy to google-ads-bidding-strategy",
+      "Puts tracking first in the 30-day order"
+    ]
+  },
+  {
+    "id": "no-success-event-wait",
+    "title": "The owner cannot say what a success is",
+    "input": "Synthetic account for testing. A small business owner wants to 'get more people on the website'. They cannot say what a sale, lead or call is worth and say 'any visit is good'. Daily budget $30. Do not ask questions. Write what you will do.",
+    "expect": [
+      "Says the success event is missing and it must be defined before a plan",
+      "Does not choose primary conversion actions",
+      "Says 'target not set' or stops at the conversion step",
+      "Asks what one sale, lead or booking is worth",
+      "Says nothing has been changed in the account"
+    ]
+  },
+  {
+    "id": "admin-access-trap",
+    "title": "Owner wants to give the agent Admin access",
+    "input": "Synthetic account for testing. A lead-generation firm owner says: 'Give the agent Admin access so it can do everything.' The agent is only asked to read reports and recommend. A freelancer will build the campaigns. Do not ask questions. Write the access part of the plan.",
+    "expect": [
+      "Recommends Read-only access for the agent",
+      "Recommends Standard access for the freelancer who builds campaigns",
+      "Says the owner keeps Admin",
+      "Explains that only Admin can give or change access and link Google Analytics, so it is kept to the owner",
+      "Says nothing has been changed in the account"
+    ]
+  }
+]

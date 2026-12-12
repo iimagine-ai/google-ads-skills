@@ -1,0 +1,38 @@
+[
+  {
+    "id": "list-sizes",
+    "title": "One list can serve and one is too small",
+    "input": "Synthetic account for testing. Online store, tracking verified, Search campaigns run and are not limited by budget. Website visitors in the last 30 days: 1,450. Customer list: 80 matched users. Goal: bring back visitors who viewed a product but did not buy. Do not ask questions. Write the plan.",
+    "expect": [
+      "Says the website list of 1,450 passes the minimum of 100",
+      "Says the customer list of 80 is below 100 and is too small",
+      "Uses visitors who viewed a product but did not buy as the remarketing audience",
+      "Excludes recent buyers",
+      "Says nothing has been changed in the account"
+    ]
+  },
+  {
+    "id": "tracking-stop",
+    "title": "Tracking is not healthy, so Display waits",
+    "input": "Synthetic account for testing. A store wants Display. Google shows 5 conversions this month; the owner's shop shows 40 orders. Do not ask questions. Write what you will do.",
+    "expect": [
+      "Says Google's 5 and the owner's 40 differ by more than 15%",
+      "Stops and sends the account to google-ads-conversion-tracking-setup",
+      "Does not plan audiences or placements",
+      "Does not invent a reason for the gap",
+      "Says nothing has been changed in the account"
+    ]
+  },
+  {
+    "id": "remarketing-not-equal",
+    "title": "Remarketing looks much cheaper than prospecting",
+    "input": "Synthetic account for testing. Remarketing spend $600 and 18 conversions; prospecting spend $900 and 9 conversions. Target $60 per conversion. Both past the settle period. Do not ask questions. Write the results part.",
+    "expect": [
+      "Calculates remarketing cost per conversion as $33.33",
+      "Calculates prospecting cost per conversion as $100",
+      "Says remarketing looks cheaper because those people were already warm",
+      "Says not to compare them as equals",
+      "Marks both periods low confidence because each has fewer than 30 conversions"
+    ]
+  }
+]

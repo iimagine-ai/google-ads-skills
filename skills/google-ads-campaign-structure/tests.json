@@ -1,0 +1,37 @@
+[
+  {
+    "id": "new-account-two-lines-plus-brand",
+    "title": "New account with two service lines that have different targets",
+    "input": "Synthetic account for testing. Local service in Victoria: a company that sells and services solar panels (target cost per lead $120) and does electrical repairs (target cost per job $45). Monthly budget $9,000: the owner wants $6,000 for solar and $3,000 for electrical, fixed. Expected conversions a month from similar past campaigns: solar 50, electrical 70, brand 25. One state, English only. Brand rule: report brand apart. Competitor rule: no. Keyword themes: solar (home solar, solar battery, commercial solar), electrical (emergency electrician, switchboard upgrade, power point installation). The owner asks: how should we structure the account? Should we split each campaign by mobile and desktop too?",
+    "expect": [
+      "Recommends separate campaigns for solar and electrical",
+      "Recommends a separate brand campaign",
+      "Recommends not splitting campaigns by device",
+      "Puts each keyword theme into its own ad group",
+      "Says the structure is a recommendation for approval"
+    ]
+  },
+  {
+    "id": "already-well-structured-wait",
+    "title": "Live account that is already consolidated and recently changed",
+    "input": "Synthetic account for testing. Online store selling coffee equipment. Live account with 3 campaigns: 'Search | Brand' (Target ROAS, 60 conversions a month), 'Search | NB | Machines' (Target ROAS, 95 conversions a month), 'PMax | All products' (Target ROAS, 140 conversions a month). Each Search ad group has one theme and one landing page. The Machines campaign's bid target was changed 6 days ago. Results are on target. An agency proposes splitting Machines into 8 campaigns, one per machine brand, each with its own budget. The owner asks: should we do it?",
+    "expect": [
+      "Recommends against splitting Machines into 8 campaigns",
+      "Calculates about 12 conversions a month per campaign if Machines were split into 8",
+      "Recommends waiting because the bid target was changed 6 days ago",
+      "Does not recommend pausing or rebuilding the existing campaigns"
+    ]
+  },
+  {
+    "id": "pause-before-replacement-trap",
+    "title": "Owner wants to delete the old campaigns the same day the new structure launches",
+    "input": "Synthetic account for testing. Lead generation: a law firm. Live account with 14 Search campaigns, one per suburb, each with 2 to 6 conversions a month (total 52 a month), all on Target CPA $150 and the same budget rules, same offer and landing pages. The firm wants to merge them into one non-brand campaign and one brand campaign. The owner says: build the new campaigns and delete all 14 old ones today so the account is clean.",
+    "expect": [
+      "Recommends merging the 14 suburb campaigns",
+      "Recommends moving in stages rather than all on one day",
+      "Recommends keeping the old campaigns running until the new ones have proven themselves",
+      "Does not delete or pause any campaign itself",
+      "Mentions that reorganizing loses the data the account has built up"
+    ]
+  }
+]

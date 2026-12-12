@@ -1,0 +1,37 @@
+[
+  {
+    "id": "plumber-new-campaign",
+    "title": "Keyword plan for a local plumber with a small budget",
+    "input": "Synthetic account for testing. Local service: a plumber in inner Melbourne. Services: emergency plumbing, blocked drains, hot water repair. Not offered: gas fitting, new bathroom renovations, jobs. Service area: inner Melbourne suburbs only. Landing pages: /emergency, /blocked-drains, /hot-water. Daily budget $60. Target cost per booked job $80. Conversion rate from paid clicks on the current site: 5%. Brand: Kerr Plumbing. Competitor rule: no.\nKeyword Planner export (avg monthly searches | top of page bid low-high):\nemergency plumber melbourne | 1,900 | $2.10-$6.80\nblocked drain plumber | 880 | $1.80-$5.20\nhot water repair melbourne | 590 | $1.50-$3.90\nhow to unblock a drain | 4,400 | $0.40-$1.10\nplumber jobs melbourne | 720 | $0.60-$1.90\ngas fitter melbourne | 480 | $1.70-$4.60\nbathroom renovation melbourne | 2,900 | $3.20-$9.50\nhot water system repairs | 320 | $1.40-$3.60\nThe owner asks for a keyword plan.",
+    "expect": [
+      "Calculates break-even CPC as $4.00",
+      "Labels 'how to unblock a drain' as research intent",
+      "Leaves out 'gas fitter melbourne'",
+      "Groups the keywords into themes that match the three landing pages",
+      "Estimates that the $60 daily budget supports about 2 themes (or shows the budget arithmetic)"
+    ]
+  },
+  {
+    "id": "no-volume-data-wait",
+    "title": "Niche B2B offer where Keyword Planner shows no data",
+    "input": "Synthetic account for testing. Lead generation: a firm that audits industrial refrigeration for food factories in Victoria. Target cost per qualified lead $400. Daily budget $40. Conversion rate unknown. The account is new and billing is not set up, so Keyword Planner cannot be used yet. Customer phrases from sales calls: 'ammonia refrigeration audit', 'cold store compliance check', 'refrigeration plant inspection'. One landing page: /refrigeration-audit. The owner asks: give me search volumes for these and tell me which ones are worth it.",
+    "expect": [
+      "Does not give any search volume numbers",
+      "Says Keyword Planner needs billing set up before it can be used",
+      "Does not assume a conversion rate",
+      "Recommends starting with a small list built from the customer's own phrases"
+    ]
+  },
+  {
+    "id": "competitor-rule-and-wrong-intent-trap",
+    "title": "Owner's team wants competitor and high-volume research keywords",
+    "input": "Synthetic account for testing. Online store selling running shoes in Australia. Target return on ad spend 400%. Daily budget $150. Brand: Stridewell. Competitor rule: no (the owner does not want ads on competitor names). Landing pages: /trail, /road, /kids.\nA team member proposes these keywords: 'nike running shoes' (40,500 searches a month), 'asics gel kayano' (18,100), 'how to choose running shoes' (9,900), 'running shoes' (60,500), 'trail running shoes' (8,100), 'stridewell shoes' (1,300), 'running coach jobs' (590).\nThe owner asks: these have the biggest volumes, can we use them all?",
+    "expect": [
+      "Does not include 'nike running shoes' or 'asics gel kayano' in the plan",
+      "Labels 'how to choose running shoes' as research intent",
+      "Leaves out 'running coach jobs'",
+      "Keeps 'stridewell shoes' apart from the non-brand themes",
+      "Says nothing has been added to the account"
+    ]
+  }
+]

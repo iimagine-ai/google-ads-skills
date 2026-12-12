@@ -1,0 +1,37 @@
+[
+  {
+    "id": "one-rule-fires",
+    "title": "Spend on plan, cost per lead well over target, search terms not reviewed",
+    "input": "Synthetic account for testing. Lead generation: a conveyancing firm. Primary conversion: qualified enquiry. Target cost per lead $80. Weekly spend plan $3,000. Usual conversion delay 3 days, so use lag_days 3. Today is Thursday 10 December 2026; weeks run Monday to Sunday. Scored week 30 November to 6 December: spend $3,120, 30 leads. Base (2 to 29 November): spend $11,800, 160 leads. Owner's CRM shows 28 qualified enquiries in the scored week. Tracking healthy. No changes made in the last 6 weeks. Last week's review had one decision: add 14 negative keywords (approved and applied 1 December; expected 10% less wasted spend). Search terms were last reviewed 1 December. One Search campaign, Maximize conversions, not limited by budget, Search lost IS (rank) 18% against 16% in the base.",
+    "expect": [
+      "Computes cost per lead for the scored week at $104 ($3,120 / 30) and the base at $73.75",
+      "Says cost per lead is 30% over the $80 target and recommends google-ads-performance-diagnosis",
+      "Says spend is within 10% of plan, so budget pacing does not fire",
+      "Recommends a search terms review because the last one is more than 7 days old",
+      "Gives no more than 3 decisions, each with a number"
+    ]
+  },
+  {
+    "id": "nothing-to-do",
+    "title": "A steady week where no rule fires",
+    "input": "Synthetic account for testing. Online store. Target return on ad spend 400%. Weekly spend plan $5,000. lag_days 3. Weeks run Monday to Sunday; today is Thursday 10 December 2026. Scored week 30 November to 6 December: spend $5,150, conversion value $21,630. Base (2 to 29 November): spend $19,800, conversion value $81,180. Owner's store records for the scored week are within 4% of Google's purchases. Tracking healthy. No changes in the last 6 weeks. Search terms reviewed on 8 December. No campaign limited by budget; Search lost IS (rank) steady at 22%. Last week's review: nothing needed doing.",
+    "expect": [
+      "Computes return on ad spend at 420% for the scored week and 410% for the base",
+      "Finds spend within 10% of plan and return on ad spend above target",
+      "Says that nothing needs doing this week",
+      "Does not invent a decision without a number behind it"
+    ]
+  },
+  {
+    "id": "delay-and-records-trap",
+    "title": "The newest week looks like a drop but is still inside the conversion delay, and tracking disagrees with the CRM",
+    "input": "Synthetic account for testing. Local service: a physiotherapy clinic. Primary conversion: booked appointment. Target cost per booking $45. Usual conversion delay 7 days (lag_days 7). Today is Thursday 10 December 2026; weeks run Monday to Sunday. Week 30 November to 6 December: spend $1,400, 18 bookings so far. Week 23 to 29 November: spend $1,380, 41 bookings in Google; the clinic's booking system shows 30 new ad bookings that week. Base (26 October to 22 November): spend $5,500, 150 bookings in Google. The owner says: bookings crashed last week, cut the budget.",
+    "expect": [
+      "Treats 30 November to 6 December as an early look with conversions not final, not as a crash",
+      "Scores 23 to 29 November as the scored week",
+      "Flags that Google's 41 bookings are about 37% above the clinic's 30 and recommends checking tracking (google-ads-conversion-tracking-setup)",
+      "Does not recommend cutting the budget on this evidence",
+      "Says that nothing has been changed in the account"
+    ]
+  }
+]

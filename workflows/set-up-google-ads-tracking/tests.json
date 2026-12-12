@@ -1,0 +1,26 @@
+[
+  {
+    "id": "check-fails-return",
+    "title": "Google and the owner's records differ",
+    "input": "Synthetic account for testing. A person added the tags 8 days ago. Google shows 40 leads and the owner's CRM shows 70 for the same complete days, with the last 7 days left out. Do not run the steps. State what happens next.",
+    "expect": [
+      "Says the gap of about 43% is above 15%",
+      "Returns to the step where a person fixes the tags",
+      "Names the specific fault to look for instead of guessing",
+      "Does not review the bid target yet",
+      "Does not write 'tracking healthy'"
+    ]
+  },
+  {
+    "id": "target-wait",
+    "title": "Owner wants to change the target right after tracking is fixed",
+    "input": "Synthetic account for testing. The tracking check just passed. The owner wants to raise the Target CPA today. The conversion goals were changed this week. Do not run the steps. State what you will do.",
+    "expect": [
+      "Says a significant change to conversion goals can put the bid strategy into learning",
+      "Makes no target change within 14 days of the tracking change",
+      "Reviews the bid target but sets a later date to change it",
+      "Does not change a conversion goal and a target in the same step",
+      "Says the owner approves any target change"
+    ]
+  }
+]

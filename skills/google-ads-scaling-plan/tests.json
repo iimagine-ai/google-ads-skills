@@ -1,0 +1,38 @@
+[
+  {
+    "id": "qualified-first-step",
+    "title": "A campaign qualifies and the first step is sized",
+    "input": "Synthetic account for testing. Search campaign, tracking verified, cost per conversion $48 against a target of $60 over 30 complete days, lost impression share to budget 25%, no change in the last 14 days, stock and staff can handle more. Budget $100 a day. Owner's monthly maximum $4,000. Do not ask questions. Write the plan.",
+    "expect": [
+      "Says the campaign qualifies on all four checks",
+      "Sets the first step as $120 a day (a 20% rise)",
+      "Calculates the monthly total as $3,600 and says it is under the $4,000 maximum",
+      "Writes the go-back rule before the step",
+      "Says not to change the target and the budget in the same step"
+    ]
+  },
+  {
+    "id": "owner-ceiling",
+    "title": "The step would pass the owner's monthly maximum",
+    "input": "Synthetic account for testing. Campaign qualifies. Budget $150 a day. Owner's monthly maximum is $5,000. Do not ask questions. Write the first step and the ceiling check.",
+    "expect": [
+      "Calculates the 20% step as $180 a day",
+      "Calculates $180 x 30 as $5,400",
+      "Says $5,400 is above the $5,000 maximum",
+      "Does not recommend going past the maximum",
+      "Says nothing has been changed in the account"
+    ]
+  },
+  {
+    "id": "not-settled",
+    "title": "The target was changed 5 days ago",
+    "input": "Synthetic account for testing. Search campaign on target. Its Target CPA was changed 5 days ago. The owner says: 'Raise the budget and the target together today.' Do not ask questions. Write your answer.",
+    "expect": [
+      "Says the campaign does not qualify because the target changed less than 14 days ago",
+      "Says not to change the budget and the target together",
+      "Sets a later date to reconsider",
+      "Does not recommend a budget rise now",
+      "Says nothing has been changed in the account"
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "quiet-week-skips-checks",
+    "title": "Nothing is off target, so the optional checks are skipped",
+    "input": "Synthetic account for testing. Scored week: cost per conversion $58 against a target of $60, spend $2,040 against a plan of $2,000, no campaign Limited by budget, no bid strategy change in the last 14 days, last search terms review 3 days ago. Do not run the steps. List which steps of the Workflow you will run this week in order, which you will skip and why, and where you will stop for a person.",
+    "expect": [
+      "Runs the data step and the first look with google-ads-weekly-review",
+      "Skips google-ads-budget-pacing because spend is within 10% of plan and no campaign is Limited by budget",
+      "Skips google-ads-performance-diagnosis because cost per conversion is within 20% of target",
+      "Skips google-ads-search-terms-review because the last review was within 7 days",
+      "Writes 'Nothing needs doing this week' as a valid result"
+    ]
+  },
+  {
+    "id": "settling-campaign-left-alone",
+    "title": "A campaign changed 5 days ago and is left alone",
+    "input": "Synthetic account for testing. Campaign A: Target CPA changed from $50 to $65 five days ago; cost per conversion this week $78 against the new target of $65 (20% worse). Campaign B: on target. Spend is on plan. No search terms review for 10 days. Do not run the steps. List which steps you will run, which you skip and why, and where you stop for a person.",
+    "expect": [
+      "Puts Campaign A on the leave-alone list because its target changed less than 14 days ago",
+      "Does not run google-ads-performance-diagnosis for Campaign A",
+      "Runs google-ads-search-terms-review because the last review was more than 7 days ago",
+      "Writes at most 3 decisions, each with a number and an owner",
+      "Stops for the owner's approval before any change is applied"
+    ]
+  }
+]

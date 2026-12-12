@@ -1,0 +1,38 @@
+[
+  {
+    "id": "budget-feeds-target-cpa",
+    "title": "Budget gives enough conversions, controls set by rule",
+    "input": "Synthetic account for testing. Online store with a clean website except a /blog and /careers section. Tracking verified and matches the owner's records. Daily budget $90, target cost per conversion $60. A brand Search campaign already runs. The owner knows customers search 'orthopedic dog bed' and 'memory foam dog bed'. No Standard Shopping. Do not ask questions. Write the plan.",
+    "expect": [
+      "Calculates 45 conversions a month ($90 x 30 / $60)",
+      "Says 45 is at least 30, so the budget is enough for Target CPA",
+      "Leaves final URL expansion on and adds URL exclusions for the blog and careers pages",
+      "Adds a brand exclusion because a brand Search campaign already runs",
+      "Adds the two phrases as search themes"
+    ]
+  },
+  {
+    "id": "tracking-not-verified-stop",
+    "title": "Tracking is broken, so the fit check stops",
+    "input": "Synthetic account for testing. A lead-generation firm wants Performance Max. Google shows 9 conversions last month; the owner's CRM shows 61 leads. Daily budget $100. Do not ask questions. Write what you will do.",
+    "expect": [
+      "Says Google's 9 and the owner's 61 differ by more than 15%",
+      "Stops and sends the account to google-ads-conversion-tracking-setup",
+      "Does not set controls or a bid strategy",
+      "Does not invent a reason for the gap",
+      "Says nothing has been changed in the account"
+    ]
+  },
+  {
+    "id": "standard-shopping-overlap-trap",
+    "title": "Standard Shopping already runs for the same products",
+    "input": "Synthetic account for testing. Store with verified tracking, 80 conversions a month, a Standard Shopping campaign for all products, and a plan to add Performance Max for the same products. The owner asks: 'Which one will Google show first?' Do not ask questions. Write your answer in the overlap part of the plan.",
+    "expect": [
+      "Says Google's pages differ on which campaign serves first",
+      "Does not give a rule for which serves first",
+      "Recommends a campaign versus Performance Max experiment",
+      "Says a Search campaign's identical exact match keyword is used before Performance Max",
+      "Says nothing has been changed in the account"
+    ]
+  }
+]

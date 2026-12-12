@@ -1,0 +1,37 @@
+[
+  {
+    "id": "new-campaign-low-volume",
+    "title": "New campaign with checked tracking but few expected conversions",
+    "input": "Synthetic account for testing. Local service: an electrician in Brisbane. New Search campaign, bid strategy Maximize conversions, conversion tracking checked last week. Expected conversions: about 12 in the first 30 days. Keywords from the plan: emergency electrician brisbane, switchboard upgrade, power point installation, ceiling fan installation. Not offered: solar, air conditioning, jobs or apprenticeships. Service area: Brisbane only (people sometimes search 'electrician gold coast' or 'electrician sunshine coast'). Brand: Volt Bros. Competitor rule: no. The owner asks: which match types, and which negatives should we start with?",
+    "expect": [
+      "Recommends phrase and exact match rather than broad match",
+      "Proposes a negative for jobs or apprenticeships",
+      "Proposes negatives for solar and air conditioning",
+      "Proposes negatives for places outside Brisbane such as gold coast",
+      "Does not propose any negative that contains 'volt bros'"
+    ]
+  },
+  {
+    "id": "broad-switch-wait-for-test",
+    "title": "Owner wants to switch a working campaign to broad match today",
+    "input": "Synthetic account for testing. Online store selling camping gear. Search campaign 'Tents', Target ROAS 500%, conversion tracking checked, 85 conversions in the last 30 days, phrase and exact keywords, on target. The owner read that broad match brings more conversions and says: switch every keyword in Tents to broad match today.",
+    "expect": [
+      "Recommends a broad match experiment instead of switching every keyword at once",
+      "States a test length of about 6 weeks",
+      "States a stop rule for the experiment",
+      "Says that nothing has been changed in the account"
+    ]
+  },
+  {
+    "id": "negative-blocks-keyword-trap",
+    "title": "A proposed negative would block the campaign's own keywords",
+    "input": "Synthetic account for testing. Lead generation: a home builder. New Search campaign, bid strategy Target CPA with checked tracking and 60 conversions a month in a similar campaign. Keywords: \"free home design consultation\", [custom home builder], \"knockdown rebuild\". A staff member proposes these account-level negatives: free (phrase), design (broad), cheap (phrase), jobs (phrase), and the brand name 'Oakridge Homes' (phrase) 'so we don't pay for brand clicks'. There is no separate brand campaign. The owner asks: are these negatives fine?",
+    "expect": [
+      "Says the phrase negative 'free' would block the keyword \"free home design consultation\"",
+      "Says the broad negative 'design' would block the keyword \"free home design consultation\"",
+      "Advises against the negative 'Oakridge Homes'",
+      "Keeps 'jobs' as an acceptable negative",
+      "Says that nothing has been changed in the account"
+    ]
+  }
+]

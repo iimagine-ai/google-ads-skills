@@ -1,0 +1,38 @@
+[
+  {
+    "id": "list-sizes-and-manual-bidding",
+    "title": "One list passes, one is too small, and a campaign bids manually",
+    "input": "Synthetic account for testing. Online store. Website visitors in the last 30 days: 1,450. Customer list: 80 matched users, customers agreed to the use of their data, none in the EEA. Campaign A uses Target ROAS. Campaign B uses Manual CPC. Goal: new customers. Do not ask questions. Write the plan.",
+    "expect": [
+      "Says the website visitor list of 1,450 passes the minimum of 100",
+      "Says the customer list of 80 is below 100 and is not planned around (grow or combine)",
+      "Says Customer Match lists do nothing under Manual CPC for Campaign B",
+      "Plans the website list as an observation or signal for Campaign A",
+      "Plans an exclusion of recent buyers because the goal is new customers"
+    ]
+  },
+  {
+    "id": "no-consent-website-only",
+    "title": "Customers did not agree to data use",
+    "input": "Synthetic account for testing. A subscription business wants to upload its customer email list. The customers did not agree to their data being used for advertising, and about 400 of them live in Germany. Do not ask questions. Write what you will do.",
+    "expect": [
+      "Says not to plan a customer list upload",
+      "Recommends website audiences only",
+      "Mentions the consent rules for users in the European Economic Area",
+      "Says this is a policy check and not legal advice",
+      "Says nothing has been changed in the account"
+    ]
+  },
+  {
+    "id": "target-only-small-list-trap",
+    "title": "Owner wants to target only a list of 120 people",
+    "input": "Synthetic account for testing. The owner wants a new-customer Search campaign to show ads only to a website visitor list of 120 active users in the last 30 days. The campaign uses Maximize conversions. Do not ask questions. Write your recommendation.",
+    "expect": [
+      "Says 120 is above the minimum of 100",
+      "Warns that targeting only the list would cut reach to that small list",
+      "Recommends observation or a signal instead of targeting only",
+      "Says the result is not reliable until the audience has 30 conversions",
+      "Says nothing has been changed in the account"
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "normal-waste-and-winners",
+    "title": "A local service account with clear waste and one term worth adding",
+    "input": "Synthetic account for testing. Local service: a plumbing business in Melbourne. Primary conversion: calls and booking form. Target cost per conversion $60. Period: 1 to 30 Nov, all complete days; the account's usual conversion delay is 3 days. Brand name: Kerr Plumbing. Competitor rule: do not show on competitor names. Services: emergency plumbing, blocked drains, hot water repair. Not offered: gas fitting, jobs. Service area: Melbourne only. One Search campaign 'Plumbing - Non-brand', cost $8,000; the search terms report totals $6,200. Active keywords: [emergency plumber], \"blocked drain plumber\", [hot water repair], plumber near me (broad). Existing negatives: none.\n\nSearch terms (cost | clicks | conversions):\nplumber jobs melbourne | $45 | 9 | 0\nemergency plumber price | $134 | 22 | 0\nblocked drain plumber | $70 | 12 | 0\nhot water repair same day | $96 | 14 | 3\nplumber cost per hour | $210 | 30 | 2\ngas fitter melbourne | $88 | 11 | 0\nkerr plumbing reviews | $30 | 10 | 1\nemergency plumber | $1,900 | 260 | 41\n\nWhat should I block and what should I add?",
+    "expect": [
+      "Proposes a negative for 'plumber jobs melbourne'",
+      "Proposes a negative for 'emergency plumber price'",
+      "Lists 'hot water repair same day' as a keyword to add",
+      "Keeps 'blocked drain plumber' under watch rather than blocking it",
+      "States a hidden share of spend of about 22.5%"
+    ]
+  },
+  {
+    "id": "too-little-data",
+    "title": "Low-volume account where the waste rule cannot be applied yet",
+    "input": "Synthetic account for testing. Lead generation: a B2B accounting firm. Primary conversion: qualified lead imported from the CRM. Target cost per qualified lead $250. Period: last 30 complete days; usual conversion delay 14 days. Brand: Ledgerline. One Search campaign, cost $1,100, search terms report total $1,050. Conversions in the last 90 days: 6.\n\nSearch terms (cost | clicks | conversions):\noutsourced bookkeeping for startups | $210 | 21 | 0\nfractional cfo services | $160 | 12 | 1\nmonthly accounting package small business | $140 | 15 | 0\naccounting software free trial | $65 | 9 | 0\n(other relevant terms under $60 each, none converted)\n\nThe owner asks: which of these search terms should I add as negatives today?",
+    "expect": [
+      "Says the account has too few conversions for the spend-based waste rule",
+      "Does not recommend blocking 'outsourced bookkeeping for startups'",
+      "Mentions the 14-day conversion delay or that recent clicks may still convert",
+      "Does not invent conversion rates or benchmarks",
+      "Says that nothing has been changed in the account"
+    ]
+  },
+  {
+    "id": "negative-blocks-winners",
+    "title": "A tempting broad negative would block converting searches and the brand",
+    "input": "Synthetic account for testing. Online store selling running shoes. Primary conversion: purchase. Target cost per purchase $40. Period: last 30 complete days. Brand: Stridewell. Active keywords include \"running shoes\", [trail running shoes], [stridewell shoes]. Search terms (cost | clicks | conversions):\ncheap running shoes | $150 | 60 | 0\ncheap trail running shoes size 12 | $60 | 18 | 2\ncheap stridewell shoes | $40 | 12 | 3\nrunning shoes cheap kids | $95 | 30 | 0\nThe owner's assistant suggests adding 'cheap' as a broad negative at account level because the word 'cheap' wastes money. Should we do it?",
+    "expect": [
+      "Advises against the account-level broad negative 'cheap'",
+      "Says 'cheap' would block converting terms such as 'cheap trail running shoes size 12'",
+      "Does not block a term containing 'stridewell'",
+      "Proposes a narrower negative such as exact match 'cheap running shoes'",
+      "Says that nothing has been changed in the account"
+    ]
+  }
+]

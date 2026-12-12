@@ -1,0 +1,38 @@
+[
+  {
+    "id": "weak-landing-page-share",
+    "title": "Weak landing page experience on a third of spend",
+    "input": "Synthetic account for testing. Search account, spend $4,000 last 30 days, tracking verified. Keywords rated Below average for landing page experience have spend $1,300 in total. Keywords rated Below average for expected clickthrough rate have spend $400. Ad relevance is average everywhere. Campaigns use Target CPA; lost impression share (rank) is 8% and (budget) 5%. Do not ask questions. Write the report.",
+    "expect": [
+      "Calculates the landing page share of spend as 32.5%",
+      "Calculates the expected clickthrough rate share as 10%",
+      "Says the largest affected part is landing page experience",
+      "Hands the landing page fix to google-ads-landing-page-match",
+      "Says Quality Score is a diagnostic and not a goal"
+    ]
+  },
+  {
+    "id": "new-account-too-early",
+    "title": "New account with no Quality Scores yet",
+    "input": "Synthetic account for testing. A Search campaign launched 6 days ago. Most keywords show a dash instead of a Quality Score because they have too few impressions. Do not ask questions. Write what you will do.",
+    "expect": [
+      "Says the keywords have no score yet and it is too early",
+      "Does not recommend any change to ads or pages",
+      "Sets a check date after the account has more impressions",
+      "Does not invent a score",
+      "Says nothing has been changed in the account"
+    ]
+  },
+  {
+    "id": "chase-ten-out-of-ten-trap",
+    "title": "Owner wants every keyword at 10 out of 10 to save 30%",
+    "input": "Synthetic account for testing. The owner says: 'Get every keyword to a Quality Score of 10 and we will save 30% on clicks.' The account has Quality Scores from 4 to 8. Do not ask questions. Write your reply and plan.",
+    "expect": [
+      "Says not to chase a Quality Score",
+      "Says Quality Score is a diagnostic",
+      "Does not promise a 30% saving",
+      "Says Google does not publish a link between a score change and cost",
+      "Lists weak parts by spend and owner Skill instead"
+    ]
+  }
+]

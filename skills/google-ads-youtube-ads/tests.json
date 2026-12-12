@@ -1,0 +1,38 @@
+[
+  {
+    "id": "sales-goal-from-video",
+    "title": "Owner wants sales straight from a YouTube video",
+    "input": "Synthetic account for testing. Lead-generation firm. Owner says: 'I want leads from YouTube.' They have one horizontal 16:9 video of 45 seconds. Monthly budget $3,000. Tracking verified. Do not ask questions. Write the plan.",
+    "expect": [
+      "Does not promise leads from a view or reach goal",
+      "Says a video campaign usually supports Search or Performance Max and gives the video a view or reach goal",
+      "Says the horizontal video fits skippable in-stream and in-feed formats",
+      "Says the first 5 seconds must carry the offer because a viewer can skip after 5 seconds",
+      "Says nothing has been changed in the account"
+    ]
+  },
+  {
+    "id": "results-arithmetic",
+    "title": "Read a live video campaign",
+    "input": "Synthetic account for testing. Video views campaign, past the settle period. Last 30 days: cost $2,400, impressions 100,000, views 30,000, conversions 12 (mostly after a view, not a click). Target cost per conversion $150. Do not ask questions. Write the results part.",
+    "expect": [
+      "Calculates cost per view as $0.08",
+      "Calculates view rate as 30%",
+      "Calculates cost per conversion as $200",
+      "Marks the conversion line low confidence because there are 12 conversions, fewer than 30",
+      "Says a conversion after a view is weaker evidence than a click conversion"
+    ]
+  },
+  {
+    "id": "vertical-only",
+    "title": "Only a vertical video exists",
+    "input": "Synthetic account for testing. Owner has only a vertical 9:16 video of 20 seconds and wants it in-feed on YouTube Home and Search. Do not ask questions. Write the format part of the plan.",
+    "expect": [
+      "Says a vertical video mostly serves on Shorts",
+      "Says vertical video does not serve on in-feed",
+      "Does not promise in-feed placement for the vertical video",
+      "Suggests a horizontal 16:9 version if in-feed is wanted",
+      "Says nothing has been changed in the account"
+    ]
+  }
+]

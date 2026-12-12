@@ -1,0 +1,38 @@
+[
+  {
+    "id": "traffic-not-page",
+    "title": "A low-converting page is fed by research searches",
+    "input": "Synthetic account for testing. Lead generation, tracking verified and matches the owner's records. Last 30 days: page A 400 clicks and 8 conversions, mostly from the keywords 'how to fix a leaking tap' and 'diy blocked drain'. Page B 120 clicks and 6 conversions, from 'emergency plumber near me'. Both pages score 5 on message match. Do not ask questions. Write the report.",
+    "expect": [
+      "Calculates page A conversion rate as 2.0%",
+      "Calculates page B conversion rate as 5.0%",
+      "Calculates the gap as 60%",
+      "Says the problem is the traffic (research keywords), not the page",
+      "Hands the fix to google-ads-keyword-research or google-ads-match-types-and-negatives"
+    ]
+  },
+  {
+    "id": "too-few-clicks-wait",
+    "title": "A page has too few clicks to judge",
+    "input": "Synthetic account for testing. Local service. Tracking verified. Page C has 60 clicks and 1 conversion in the last 30 days. Message match score 3. Do not ask questions. Write what you will do with page C.",
+    "expect": [
+      "Says 60 clicks is below 100, so the page is too early to judge",
+      "Does not give a verdict on the page's conversion rate",
+      "Still reports the message match score of 3",
+      "Does not recommend a redesign",
+      "Says nothing has been changed in the account"
+    ]
+  },
+  {
+    "id": "tracking-broke-not-page",
+    "title": "Conversions fell to near zero, so tracking comes first",
+    "input": "Synthetic account for testing. Lead generation. Page D usually converts at 4%. This month Google shows 6 conversions from 500 clicks, and the owner's CRM shows 41 leads from the same days. Do not ask questions. Write what you will do.",
+    "expect": [
+      "Says the gap between Google's 6 and the owner's 41 is more than 15%",
+      "Stops and sends the account to google-ads-conversion-tracking-setup",
+      "Does not recommend changing the landing page",
+      "Says a page cannot be judged on wrong numbers",
+      "Says nothing has been changed in the account"
+    ]
+  }
+]

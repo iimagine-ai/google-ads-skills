@@ -1,0 +1,38 @@
+[
+  {
+    "id": "weak-asset-group",
+    "title": "One asset group takes most of the spend and gives few conversions",
+    "input": "Synthetic account for testing. Performance Max, tracking verified, past the 14-day settle period. This period cost $3,000, 50 conversions, value $9,000. Last period cost $2,800, 56 conversions. Group A cost $1,800 and 14 conversions. Group B cost $1,200 and 36 conversions. Target cost per conversion $55. Do not ask questions. Write the review.",
+    "expect": [
+      "Calculates cost per conversion this period as $60 and last period as $50",
+      "Calculates the change as +20%",
+      "Calculates group A share of spend as 60% and share of conversions as 28%",
+      "Marks group A as weak and group B as strong",
+      "Recommends changing group A (assets or theme) rather than stopping the campaign"
+    ]
+  },
+  {
+    "id": "still-settling-wait",
+    "title": "A target was changed 6 days ago",
+    "input": "Synthetic account for testing. Performance Max. The target return on ad spend was changed from 400% to 500% six days ago and cost per conversion rose since. Do not ask questions. Write what you will do.",
+    "expect": [
+      "Says the campaign is settling until 14 days after the change",
+      "Recommends no change",
+      "Does not judge the result",
+      "Sets a later review date",
+      "Says nothing has been changed in the account"
+    ]
+  },
+  {
+    "id": "brand-share-trap",
+    "title": "Most conversions come from brand searches",
+    "input": "Synthetic account for testing. Performance Max with tracking verified. 60 conversions in the period; search categories show 40 of them from brand searches. A brand Search campaign also runs. Cost per conversion is $30 against a target of $50. Do not ask questions. Write the brand part of the review.",
+    "expect": [
+      "Calculates the brand share of conversions as about 67%",
+      "Says Performance Max may be taking brand traffic that Search would win",
+      "Recommends a brand exclusion and hands it to google-ads-performance-max-setup",
+      "Asks for or calculates the non-brand result before calling the campaign a success",
+      "Says the reports are observational and cannot prove overlap"
+    ]
+  }
+]

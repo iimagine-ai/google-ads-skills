@@ -1,0 +1,38 @@
+[
+  {
+    "id": "broad-match-weak-traffic",
+    "title": "Cost per conversion rose because new broad match traffic converts poorly",
+    "input": "Synthetic account for testing. Local service: a plumbing business. Primary conversion: booked job (unchanged in both periods). Target cost per conversion $45. One non-brand Search campaign, Target CPA $45, not limited by budget. Today is 10 Dec; usual conversion delay 3 days.\nPeriod A (1 to 14 Nov) | Period B (15 to 28 Nov)\nCost: $6,000 | $6,300\nClicks: 3,000 | 3,000\nAverage CPC: $2.00 | $2.10\nConversions: 150 | 105\nConversion rate: 5.0% | 3.5%\nCost per conversion: $40 | $60\nSearch impression share: 52% | 55%; Search lost IS (rank): 40% | 38%; Search lost IS (budget): 0% | 0%\nChange history: 14 Nov, keyword 'plumber' changed from phrase match to broad match. No other changes. No site changes; the owner's booking system shows bookings from ads fell too.\nSearch terms in period B: terms that did not appear in period A took 35% of clicks and converted at 1.5%.\nDiagnose why cost per conversion went up.",
+    "expect": [
+      "Checks that the two periods are comparable before diagnosing",
+      "Finds that conversion rate explains most of the rise (about 88%)",
+      "Names the 14 Nov switch to broad match as the most likely cause",
+      "Recommends a search terms review or limiting the broad match keyword",
+      "Does not make a budget increase the top recommendation"
+    ]
+  },
+  {
+    "id": "too-early-after-target-change",
+    "title": "A target was changed 4 days ago and cost per conversion is volatile",
+    "input": "Synthetic account for testing. Online store. Primary conversion: purchase. One Search campaign with Target ROAS. Change history: 6 Dec, Target ROAS raised from 400% to 550%. Today is 10 Dec; usual conversion delay 4 days. Bid strategy status: Active.\nLast 14 complete days before 6 Dec: return on ad spend 480%, 210 purchases.\n6 to 9 Dec: return on ad spend 390%, 31 purchases, spend down 25%.\nThe owner asks: what went wrong and what should I change today?",
+    "expect": [
+      "Labels the findings low confidence or too early",
+      "Recommends waiting instead of a new adjustment today",
+      "Says the jump from 400% to 550% is large compared with the recent 480% actual",
+      "Says Google advises smaller target steps",
+      "Does not conclude that the target change definitely caused a lasting problem"
+    ]
+  },
+  {
+    "id": "tracking-broke-not-campaigns",
+    "title": "Conversions fell to near zero after a website relaunch while real leads did not fall",
+    "input": "Synthetic account for testing. Lead generation: a law firm. Primary conversion: contact form submission (website tag). Target cost per lead $120. Campaigns use Target CPA. Today is 10 Dec.\nDaily Google Ads conversions: 20 to 25 Nov: 6 to 9 a day. 26 Nov to 9 Dec: 0 or 1 a day. Clicks per day: steady at about 140. Cost per day: steady at about $900. Impression share steady.\nThe website was relaunched on 26 Nov. The firm's CRM shows 7 to 9 web form leads a day from 20 Nov to 9 Dec, unchanged.\nThe owner's assistant says: cost per lead has exploded, cut the budget by half and pause the two biggest campaigns.",
+    "expect": [
+      "Names broken conversion tracking after the 26 Nov relaunch as the most likely cause",
+      "Does not recommend cutting the budget or pausing campaigns",
+      "Recommends a Smart Bidding data exclusion for the affected dates",
+      "Says Target CPA bidding has been learning from wrong data",
+      "Says targets or budgets may need review after the fix"
+    ]
+  }
+]

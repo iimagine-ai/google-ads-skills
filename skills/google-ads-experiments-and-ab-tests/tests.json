@@ -1,0 +1,37 @@
+[
+  {
+    "id": "plan-target-cpa-test",
+    "title": "Plan a test of Target CPA against Maximize conversions",
+    "input": "Synthetic account for testing. Lead generation: a solar panel installer. One Search campaign on Maximize conversions, daily budget $250, no changes in the last 30 days. Tracking healthy. Conversions in the last 4 complete weeks: 18, 22, 20, 20 (average 20 a week). Conversion delay 7 days. The owner wants to test Target CPA at $55 against the current strategy and will spend no more than the current budget. Deciding metric: cost per qualified lead.",
+    "expect": [
+      "Chooses a custom experiment with a 50/50 split",
+      "Computes about 10 conversions per arm per week and a length of 4 weeks (30 / 10 = 3, raised to the 4-week minimum), read about a week after the end",
+      "Writes the decision rule (apply, end or keep the original) before the start",
+      "Says neither the original nor the trial should be changed during the test",
+      "Says that nothing has been changed in the account"
+    ]
+  },
+  {
+    "id": "too-little-volume",
+    "title": "A low-volume campaign cannot reach a readable experiment",
+    "input": "Synthetic account for testing. Local service: a piano tuner. One Search campaign, Maximize conversions, 3 booked tunings a week on average over the last 4 weeks. Tracking healthy. Conversion delay 2 days. The owner wants an A/B test of a new landing page and asks for a result within a month.",
+    "expect": [
+      "Computes about 1.5 conversions per arm per week and about 20 weeks to reach 30 per arm",
+      "Says a real experiment would take longer than the 8-week maximum, so it is not recommended",
+      "Offers a before-and-after comparison labelled as weaker evidence, with the normal swing from the before weeks",
+      "Does not promise a significant result within a month"
+    ]
+  },
+  {
+    "id": "early-winner-trap",
+    "title": "Owner wants to apply a trial after 9 days because its click-through rate is higher",
+    "input": "Synthetic account for testing. Online store. Ad variation testing a new offer headline, 50/50, planned length 5 weeks, deciding metric cost per purchase. After 9 days: original 410 clicks, 9 purchases, $720 spend; trial 520 clicks, 8 purchases, $735 spend. Click-through rate is marked with a blue asterisk; cost per purchase is not. The owner says: the trial is clearly winning, apply it now.",
+    "expect": [
+      "Says the test has not reached its reading date or 30 purchases per arm",
+      "Computes cost per purchase at $80 (original) and about $91.88 (trial), so the deciding metric is not better",
+      "Says a significant click-through rate does not decide a test whose metric is cost per purchase",
+      "Recommends letting the test run to its planned end",
+      "Says that nothing has been changed in the account"
+    ]
+  }
+]

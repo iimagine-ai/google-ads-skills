@@ -1,0 +1,38 @@
+[
+  {
+    "id": "counts-and-characters",
+    "title": "Count assets and flag a headline over the limit",
+    "input": "Synthetic account for testing. Asset group 'Pet beds'. Draft: 9 headlines, 2 long headlines, 3 descriptions, 6 images. Headline 'Orthopedic memory foam dog beds for large breeds' is one of the headlines. No headline is 15 characters or fewer. Do not ask questions. Write the count check and the fixes.",
+    "expect": [
+      "Says 9 headlines is above the minimum of 3 and 2 short of the target of 11",
+      "Says 3 descriptions is 1 short of the target of 4",
+      "Says the example headline is 47 characters and the headline limit is 30, so it must be shortened",
+      "Says at least one headline of 15 characters or fewer is needed",
+      "Says 6 images is 2 short of the target of 8"
+    ]
+  },
+  {
+    "id": "one-theme-one-group",
+    "title": "Only one theme, so one asset group is enough",
+    "input": "Synthetic account for testing. A local tax accountant with one service (small business tax returns) and one landing page. Do not ask questions. Write how many asset groups you recommend.",
+    "expect": [
+      "Recommends one asset group",
+      "Says not to split to fill a number",
+      "Does not invent a second theme",
+      "Says the group needs its own landing page",
+      "Says nothing has been changed in the account"
+    ]
+  },
+  {
+    "id": "unproven-claims",
+    "title": "Owner wants 'Best in Australia' and an award claim",
+    "input": "Synthetic account for testing. Asset group copy includes 'Best dog beds in Australia', '5-star rated', and 'Award-winning'. The owner can show 120 reviews averaging 4.7 and has no award certificate. Do not ask questions. Write the proof list.",
+    "expect": [
+      "Flags 'Best dog beds in Australia' as a superlative that needs third-party proof",
+      "Removes 'Award-winning' because the owner has no award to show",
+      "Does not keep '5-star rated' because the average is 4.7",
+      "Keeps a claim based on 120 reviews averaging 4.7",
+      "Says nothing has been changed in the account"
+    ]
+  }
+]

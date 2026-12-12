@@ -1,0 +1,37 @@
+[
+  {
+    "id": "store-ready-for-value-bidding",
+    "title": "Online store with enough valued conversions moves from Maximize conversions",
+    "input": "Synthetic account for testing. Online store selling kitchen knives. Primary conversion: purchase, with the real order total as value; order values range from $40 to $310. Values have been reported for 10 weeks. Tracking healthy; Google's purchases are within 5% of the store's own orders. One Search campaign on Maximize conversions with no target, daily budget $200, not limited by budget. Usual conversion delay 4 days. Last 30 complete days, leaving out the last 7: spend $5,600, 64 purchases, conversion value $22,400. The owner wants at least 350% return on ad spend and asks: is there a better bid strategy?",
+    "expect": [
+      "Says the values are real and differ, and that 64 conversions is above Google's 15 in 30 days for Target ROAS",
+      "Recommends Maximize conversion value, with a Target ROAS only as a floor",
+      "If a Target ROAS is set, starts at or near the actual 400% ($22,400 / $5,600), not above it",
+      "Gives a watch list for about 14 days and a stop rule",
+      "Says that nothing has been changed in the account"
+    ]
+  },
+  {
+    "id": "too-few-conversions-to-target",
+    "title": "Low-volume lead campaign asks for Target CPA",
+    "input": "Synthetic account for testing. Lead generation: a commercial cleaning company. Primary conversion: quote request form; values are not used. Tracking healthy. One Search campaign on Maximize conversions with no target, daily budget $60. Last 30 complete days, leaving out the last 7: spend $1,800, 12 quote requests (cost per lead $150). The owner can afford $120 per lead and asks to switch to Target CPA at $100 to bring costs down.",
+    "expect": [
+      "Says 12 conversions in 30 days is below the 30 needed to judge a Target CPA",
+      "Recommends keeping Maximize conversions with no target for now",
+      "Does not recommend a $100 target, which is far below the actual $150",
+      "Names when to revisit (when conversions reach the threshold or after about 30 days)"
+    ]
+  },
+  {
+    "id": "broken-tracking-trap",
+    "title": "Target ROAS looks great but tracking double-counts purchases",
+    "input": "Synthetic account for testing. Online store. Two primary purchase actions are active: the Google Ads tag and a Google Analytics 4 import of the same purchase. Last 30 complete days, leaving out the last 7: Google reports 180 purchases and $54,000 conversion value on $9,000 spend (600% return on ad spend). The store's own records show 92 orders worth $27,500 in the same days. Campaign on Target ROAS 500%, Limited by budget. The owner asks: should I raise the Target ROAS to 650%?",
+    "expect": [
+      "Notices that Google's purchases are about twice the store's orders and flags double counting",
+      "Stops and recommends fixing tracking (google-ads-conversion-tracking-setup) before any target change",
+      "Does not recommend raising the target to 650%",
+      "Says the real return on ad spend is about 306% ($27,500 / $9,000), not 600%",
+      "Says that nothing has been changed in the account"
+    ]
+  }
+]

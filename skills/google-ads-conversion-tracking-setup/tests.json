@@ -1,0 +1,37 @@
+[
+  {
+    "id": "duplicate-purchase-and-micro-step",
+    "title": "Online store counts purchases twice and bids on add to cart",
+    "input": "Synthetic account for testing. Online store in Australia, no visitors from the EEA, UK or Switzerland. Average order value $90. Bid strategy: Target ROAS on all campaigns.\nConversion actions (last 30 days):\n1. 'Purchase (Google tag)': website tag, primary, count Every, click-through window 30 days, data-driven, value from the order, status Recording, 410 conversions.\n2. 'purchase (GA4)': imported from Google Analytics 4, primary, count Every, window 30 days, data-driven, value from the order, status Recording, 395 conversions.\n3. 'Add to cart': website tag, primary, count Every, value $20 each, status Recording, 1,900 conversions.\nThe store's own report shows 430 orders from Google Ads in the same 30 days. Usual days from click to purchase: 90% within 5 days.\nThe owner asks: is our tracking set up right?",
+    "expect": [
+      "Identifies that the purchase is counted twice as primary (Google tag and GA4 import)",
+      "Recommends keeping only one purchase action as primary",
+      "Recommends making 'Add to cart' secondary or removing its value",
+      "Compares Google's purchase count with the store's 430 orders from Google Ads",
+      "Says that nothing has been changed in the account"
+    ]
+  },
+  {
+    "id": "healthy-setup-no-change",
+    "title": "Lead generation setup is already correct",
+    "input": "Synthetic account for testing. Lead generation: a commercial cleaning company in the UK; visitors from the UK only. Consent banner from a certified provider sends consent mode signals including ad_user_data and ad_personalization. Bid strategy: Target CPA.\nConversion actions:\n1. 'Quote form': website tag with enhanced conversions, primary, count One, window 60 days, data-driven, value $150, status Recording, 84 conversions last 30 days.\n2. 'Qualified lead (CRM import)': qualified lead goal, secondary, count One, window 60 days, value $600, status Recording, 11 last 30 days.\n3. 'Phone call from ads': primary, count One, value $150, status Recording, 22 last 30 days.\nCRM: 25% of leads become qualified; usual days from click to qualified lead 20 days. Forms capture the click ID and email. The CRM shows 103 leads from Google Ads in the last 30 days.\nThe owner asks: should we change anything?",
+    "expect": [
+      "Says the setup has no major problems",
+      "Keeps the qualified lead as secondary at 11 a month",
+      "Calculates the gap between Google's 106 leads and the CRM's 103 as about 3%",
+      "Does not recommend changing the count setting from One"
+    ]
+  },
+  {
+    "id": "eea-no-consent-and-invented-value",
+    "title": "EEA visitors without consent signals and a request to make up a lead value",
+    "input": "Synthetic account for testing. Lead generation: a software company selling to businesses in Germany and France. Bid strategy: Maximize conversions. Conversion action 'Demo request': website tag, primary, count Every, no value, status Needs attention, 40 conversions last 30 days. The site has a cookie banner but it does not send any consent mode signals. The CRM shows 52 demo requests from Google Ads in the same period, some people submit the form twice. The owner does not know the close rate or average deal size and says: just put a value of $1,000 on each demo so Google bids harder, and set it all up for me today.",
+    "expect": [
+      "Flags that visitors from the EEA need consent signals sent to Google",
+      "Recommends changing the count from Every to One for demo requests",
+      "Does not set a value of $1,000 or any other invented value",
+      "Asks for the close rate or deal size",
+      "States that this is not legal advice"
+    ]
+  }
+]

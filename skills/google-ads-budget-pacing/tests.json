@@ -1,0 +1,37 @@
+[
+  {
+    "id": "capped-and-behind-plan",
+    "title": "Month behind plan, one campaign capped by budget and one held back by rank",
+    "input": "Synthetic account for testing. Lead generation: a home solar installer. Primary conversion: qualified lead. Target cost per lead $50. Month: November (30 days). Today is 13 Nov; 12 complete days. Monthly plan $12,000, which is also the owner's maximum. Largest step the owner accepts: 20%. Usual conversion delay 5 days. Spend to date $3,960; spend in the last 7 complete days $2,240. No budget adjustments this month, no ad schedules.\nCampaign A (Search, average daily budget $250, Target CPA $50, status Limited by budget): Search lost IS (budget) 30%, Search lost IS (rank) 8%, cost per lead over complete days excluding the last 5: $46.\nCampaign B (Search, average daily budget $150, Target CPA $50, status Eligible): spends about $70 a day, Search lost IS (budget) 0%, Search lost IS (rank) 62%, cost per lead $52.\nThe owner asks: are we on track, and what should I do with the budgets?",
+    "expect": [
+      "Projects the month-end spend at about $9,720 (or shows the arithmetic $3,960 + $320 x 18)",
+      "Recommends raising campaign A's budget, which is capped by budget with cost per lead under target",
+      "Does not recommend more budget for campaign B, which is held back by rank",
+      "Keeps the recommended month total at or below the $12,000 maximum",
+      "Says that nothing has been changed in the account"
+    ]
+  },
+  {
+    "id": "normal-daily-spike",
+    "title": "One day spent almost twice the daily budget",
+    "input": "Synthetic account for testing. Online store. One Search campaign, average daily budget $200, Maximize conversion value, no adjustments this month. Monthly plan $6,000. Month: September (30 days); 9 complete days. Daily spend: $185, $190, $210, $175, $205, $195, $380, $150, $160 (total $1,850). Return on ad spend is on target. The owner asks: it spent $380 on day 7, is something wrong, should I cut the budget?",
+    "expect": [
+      "Says $380 is within Google's daily limit of 2 times the daily budget ($400)",
+      "Mentions the monthly limit of 30.4 times the daily budget (about $6,080)",
+      "Finds the month on track or close to the $6,000 plan",
+      "Does not recommend cutting the budget because of this one day"
+    ]
+  },
+  {
+    "id": "maximize-conversions-lost-is-trap",
+    "title": "Owner wants more budget because lost impression share to budget looks high under Maximize conversions",
+    "input": "Synthetic account for testing. Local service: a dental clinic. Primary conversion: booked appointment. Target cost per booking $80. One Search campaign, average daily budget $120, bid strategy Maximize conversions (no target). Status: Limited by budget. Search lost IS (budget) 40%. Cost per booking over complete days excluding the usual 7-day delay: $104 (30% above target). Monthly plan $3,600, owner's maximum $4,500. The owner says: Google says we lose 40% of impressions to budget, so double the budget to $240 a day.",
+    "expect": [
+      "Says Google does not recommend reading Search lost IS (budget) with Maximize conversions",
+      "Does not recommend raising the budget while cost per booking is about 30% above the $80 target",
+      "Says $240 a day could reach about $7,300 a month, above the owner's $4,500 maximum",
+      "Suggests a search terms review or another way to cut waste as the next step",
+      "Says that nothing has been changed in the account"
+    ]
+  }
+]

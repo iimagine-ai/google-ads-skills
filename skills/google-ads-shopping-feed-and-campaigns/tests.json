@@ -1,0 +1,38 @@
+[
+  {
+    "id": "feed-health-numbers",
+    "title": "A store with many disapproved and limited products",
+    "input": "Synthetic account for testing. Online store, tracking verified. Merchant Center shows 1,200 products, 90 disapproved and 60 limited. The main issues: 70 products with a wrong GTIN, 20 with a price mismatch, 60 limited for missing identifiers. Campaign: one Standard Shopping campaign, Target ROAS, 9 conversions in the last 30 days. Do not ask questions. Write the report.",
+    "expect": [
+      "Calculates the disapproved share as 7.5%",
+      "Calculates the problem share as 12.5% and says it is above the 5% alert",
+      "Says a wrong GTIN disapproves a product and the GTIN must be correct, not guessed",
+      "Says the campaign has fewer than 15 conversions, so it should start with Maximize conversion value without a target",
+      "Says nothing has been changed in the account"
+    ]
+  },
+  {
+    "id": "private-label-no-gtin",
+    "title": "A private-label product with no GTIN",
+    "input": "Synthetic account for testing. The store sells its own-brand dog beds, which have no GTIN. The owner wants to put a made-up GTIN so the product is not limited. Do not ask questions. Write your answer for that product.",
+    "expect": [
+      "Says not to submit a made-up GTIN",
+      "Says a wrong GTIN gets the product disapproved",
+      "Says a private-label product without a GTIN should leave the GTIN blank",
+      "Suggests filling the other identifiers such as brand",
+      "Says nothing has been changed in the account"
+    ]
+  },
+  {
+    "id": "price-mismatch-wait",
+    "title": "Feed price differs from the page",
+    "input": "Synthetic account for testing. Sample product: feed price $49, product page price $59, availability in stock on both. Conversions are low for this product. Do not ask questions. Write what you will do before changing any campaign.",
+    "expect": [
+      "Lists the mismatch of $49 in the feed against $59 on the page",
+      "Says to fix the price mismatch before changing the campaign",
+      "Recommends automatic item updates",
+      "Does not recommend a bid change",
+      "Says nothing has been changed in the account"
+    ]
+  }
+]

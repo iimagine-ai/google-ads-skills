@@ -1,0 +1,26 @@
+[
+  {
+    "id": "feed-problem-stops",
+    "title": "The feed has a high problem share, so the launch waits",
+    "input": "Synthetic account for testing. A store wants to launch Shopping. The feed has 1,000 products and 80 are disapproved or limited. Tracking is verified. Do not run the steps. List which steps you will run from here, where you stop and why, and what the owner approves.",
+    "expect": [
+      "Calculates the problem share as 8%",
+      "Says 8% is at or above the 5% alert, so it stops at the feed step",
+      "Says the feed is fixed before tracking or approval continue",
+      "Says a person launches only after the owner approves the start pack",
+      "Says nothing has been created before approval"
+    ]
+  },
+  {
+    "id": "healthy-goes-to-approval",
+    "title": "Everything is healthy, so the owner approves and a person launches",
+    "input": "Synthetic account for testing. A store wants Performance Max. Setup and asset groups are written, there is no feed problem, and the tracking check shows the purchase action Verified with conversions in the last 3 days. Do not run the steps. List what happens next in order, who does each step, and when the review happens.",
+    "expect": [
+      "Writes 'tracking healthy' and continues",
+      "Shows the owner the start pack, the daily budget and the review date for approval",
+      "Says a person creates the campaign after approval",
+      "Sets the review 14 days after launch",
+      "Makes no change to the bid strategy, target or budget before the review"
+    ]
+  }
+]
